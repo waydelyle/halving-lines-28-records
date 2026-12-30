@@ -1,0 +1,22 @@
+{
+  "title": "Twenty-Eight New Integer Point-Set Halving-Line Lower Bounds (n = 34 to 100) and Fifteen Generalized Pseudoline Improvements",
+  "upload_type": "dataset",
+  "description": "Explicit general-position integer point sets establishing twenty-eight new lower bounds for the maximum number of planar halving lines h(n) across 18 even and 10 odd sizes in n = 34 to 100, including h(96) >= 339 (+12 over the best prior public point set), h(78) >= 258 (+6), h(80) >= 264 (+6 over existing public sets; +5 over the 259-line joint Proposition-4 two-point insertion from the public n = 78 set), h(72) >= 231 (+5), and h(81) >= 450 (+5). Fifteen sizes set new live lower bounds on the generalized pseudoline maximum h~(n): 9 had previously been exceeded by 2025-2026 straight-line sets, 6 (n = 48, 69, 72, 81, 87, 93) cross Bereg and Haghpanah's 2020/2022 pseudoline table for the first time, and 4 (n = 48, 72, 81, 93) strictly leapfrog a strictly higher pseudoline-only bound. Includes all 28 integer witnesses, 4 positive controls, two independent exact-arithmetic standalone Python verifiers, hostile negative controls, the full 151-row experiment ledger (including an honest null report on four-point orchard searches), and SHA-256 checksums.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "version": "v1.0.0",
+  "keywords": [
+    "halving lines",
+    "k-sets",
+    "combinatorial geometry",
+    "pseudoline arrangements",
+    "integer point sets",
+    "exact integer verification"
+  ]
+}
